@@ -1,4 +1,4 @@
-# Tivali
+# Tivali(TIny VALIdator)
 
 A minimal, single-file JavaScript schema validator with a functional, composable API.
 
